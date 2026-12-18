@@ -5,23 +5,23 @@
 class Swoop < Formula
   desc "TUI/CLI skill manager for Claude Code + Codex"
   homepage "https://github.com/StreamlinedStartup/skillswoop"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   depends_on "node"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/StreamlinedStartup/skillswoop/releases/download/v0.4.0/swoop_0.4.0_darwin_x86_64.tar.gz"
-      sha256 "ec9ad57edf7c4165e01eb64ff2db330feb3152a2d1d8f3e42593fb0507172e19"
+      url "https://github.com/StreamlinedStartup/skillswoop/releases/download/v0.4.1/swoop_0.4.1_darwin_x86_64.tar.gz"
+      sha256 "3191dde47c71cfbfe458bd5596361c75bee6b712b8ded7e736c123ea0f46acda"
 
       define_method(:install) do
         bin.install "swoop"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/StreamlinedStartup/skillswoop/releases/download/v0.4.0/swoop_0.4.0_darwin_arm64.tar.gz"
-      sha256 "f3eecd81bcae866800ee4741303aef2673f1f344dc00c63eda505b5db2f5a668"
+      url "https://github.com/StreamlinedStartup/skillswoop/releases/download/v0.4.1/swoop_0.4.1_darwin_arm64.tar.gz"
+      sha256 "ce8c72357be9370104c39eab15968fee4a9a3155ab0d6dc2f288eafda66a9c97"
 
       define_method(:install) do
         bin.install "swoop"
@@ -31,15 +31,15 @@ class Swoop < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/StreamlinedStartup/skillswoop/releases/download/v0.4.0/swoop_0.4.0_linux_x86_64.tar.gz"
-      sha256 "62703b24a88e7533271c2adf4fe2b578f5faa57cfda2d5713733941bc4c10c7f"
+      url "https://github.com/StreamlinedStartup/skillswoop/releases/download/v0.4.1/swoop_0.4.1_linux_x86_64.tar.gz"
+      sha256 "ccb15645f940e998e38da4a6577d248bfb9f2ff8ea28350122dde912718e68a5"
       define_method(:install) do
         bin.install "swoop"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/StreamlinedStartup/skillswoop/releases/download/v0.4.0/swoop_0.4.0_linux_arm64.tar.gz"
-      sha256 "f1a1245f4816a590bc6fd84cb0917d8001f5c442a67a4e3442baf1f631e7570f"
+      url "https://github.com/StreamlinedStartup/skillswoop/releases/download/v0.4.1/swoop_0.4.1_linux_arm64.tar.gz"
+      sha256 "6be042f6daff2173f0fad2f148ca25c3d3dce2cd0db8c9223b8acef2a72d6ddc"
       define_method(:install) do
         bin.install "swoop"
       end
